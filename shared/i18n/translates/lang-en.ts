@@ -43,9 +43,9 @@ export const langEn: TranslationDictionary = {
       stackDetail: "Clean architecture, TypeScript & SQL Server tuning.",
     },
     featured: {
-      headline: "Enterprise HRIS Modules",
+      headline: "Featured Projects",
       subheadline:
-        "Selected production modules designed, engineered, and optimized at scale in EMSC.",
+        "Highlighted personal full-stack products alongside core enterprise HRIS systems.",
     },
   },
   hero: {
@@ -69,24 +69,44 @@ export const langEn: TranslationDictionary = {
   projects: {
     metaTitle: "Projects",
     metaDescription: "Selected work and case studies.",
-    pageTitle: "Enterprise Projects & HRIS System",
+    pageTitle: "Personal & Enterprise Projects",
     pageSubtitle:
-      "Core human resource management modules at scale in EMSC, where I directly designed, developed, and optimized specialized business modules.",
-    headline: "Enterprise Projects & HRIS System",
+      "Full-stack personal products and enterprise HRIS modules I’ve designed, engineered, and optimized from architecture to production.",
+    headline: "Personal & Enterprise Projects",
     subheadline:
-      "Core human resource management modules at scale in EMSC, where I directly designed, developed, and optimized specialized business modules.",
+      "Full-stack personal products and enterprise HRIS modules I’ve designed, engineered, and optimized from architecture to production.",
     viewAll: "View all projects",
     detailsCue: "Details",
-    filters: {
-      all: "All",
-      hris: "HRIS Core",
-      automation: "Automation & AI",
-      analytics: "Analytics",
+    tabs: {
+      ariaLabel: "Project categories",
+      personal: "Personal Projects",
+      enterprise: "Enterprise Projects",
+    },
+    links: {
+      github: "View {title} on GitHub",
+      demo: "Open {title} live demo",
+      demoAccount: "View demo login for {title}",
+    },
+    demoAccess: {
+      title: "Demo Account",
+      hint: "Click to view login credentials for the live demo",
+      username: "Account",
+      password: "Password",
+      copy: "Copy",
+      copied: "Copied",
+      showPassword: "Show password",
+      hidePassword: "Hide password",
+      openDemo: "Open demo",
+    },
+    placeholder: {
+      imagePending: "[TODO: Add project screenshot]",
     },
     modal: {
       roleHeading: "Architectural Role",
       impactHeading: "Key Business Impact",
       stackHeading: "Technology Stack",
+      prevImage: "Previous screenshot",
+      nextImage: "Next screenshot",
       close: "Close",
     },
     items: {
@@ -145,6 +165,20 @@ export const langEn: TranslationDictionary = {
           "Transitioned enterprise training from manual spreadsheets to structured digital learning pathways with measurable assessment outcomes.",
         meta: "",
         imageAlt: "Online lessons",
+      },
+      legentail: {
+        iconLabel: "POS",
+        categoryLabel: "Retail Management System",
+        title: "Legentail",
+        summary:
+          "Modern retail management and POS platform unifying real-time checkout, inventory control, order tracking, and revenue dashboards.",
+        description:
+          "A full-stack Retail Management System designed for fast counter checkout and streamlined store operations. Combines a responsive POS terminal with product catalog management, real-time stock synchronization, customer & order history, and daily sales analytics backed by PostgreSQL.",
+        role: "Creator & Full-Stack Developer — designed the relational PostgreSQL schema, built the Next.js & TypeScript application, and crafted the responsive POS and dashboard UI with Tailwind CSS.",
+        impact:
+          "Streamlined end-to-end retail workflows from POS billing to inventory updates and live revenue reporting in a single, fast web platform.",
+        meta: "",
+        imageAlt: "Legentail retail management dashboard and POS interface",
       },
     },
   },

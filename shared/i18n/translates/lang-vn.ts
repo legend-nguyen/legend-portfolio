@@ -44,9 +44,9 @@ export const langVn: TranslationDictionary = {
       stackDetail: "Kiến trúc tinh gọn, TypeScript & tối ưu SQL Server.",
     },
     featured: {
-      headline: "Các phân hệ HRIS doanh nghiệp",
+      headline: "Dự án nổi bật",
       subheadline:
-        "Các phân hệ sản phẩm cốt lõi được thiết kế, xây dựng và tối ưu hóa ở quy mô doanh nghiệp tại EMSC.",
+        "Các sản phẩm cá nhân full-stack tiêu biểu cùng những phân hệ HRIS doanh nghiệp cốt lõi.",
     },
   },
   hero: {
@@ -70,24 +70,44 @@ export const langVn: TranslationDictionary = {
   projects: {
     metaTitle: "Dự án",
     metaDescription: "Các dự án tiêu biểu và nghiên cứu tình huống.",
-    pageTitle: "Dự án Doanh nghiệp & Hệ thống HRIS",
+    pageTitle: "Dự án Cá nhân & Doanh nghiệp",
     pageSubtitle:
-      "Các phân hệ cốt lõi phục vụ quản trị nguồn nhân lực quy mô lớn tại EMSC, nơi tôi trực tiếp thiết kế, phát triển và tối ưu hóa các module nghiệp vụ chuyên sâu.",
-    headline: "Dự án Doanh nghiệp & Hệ thống HRIS",
+      "Các sản phẩm cá nhân full-stack và phân hệ HRIS doanh nghiệp do tôi trực tiếp thiết kế, phát triển và tối ưu hóa từ kiến trúc đến vận hành thực tế.",
+    headline: "Dự án Cá nhân & Doanh nghiệp",
     subheadline:
-      "Các phân hệ cốt lõi phục vụ quản trị nguồn nhân lực quy mô lớn tại EMSC, nơi tôi trực tiếp thiết kế, phát triển và tối ưu hóa các module nghiệp vụ chuyên sâu.",
+      "Các sản phẩm cá nhân full-stack và phân hệ HRIS doanh nghiệp do tôi trực tiếp thiết kế, phát triển và tối ưu hóa từ kiến trúc đến vận hành thực tế.",
     viewAll: "Xem tất cả dự án",
     detailsCue: "Chi tiết",
-    filters: {
-      all: "Tất cả",
-      hris: "HRIS Cốt lõi",
-      automation: "Tự động hóa & AI",
-      analytics: "Phân tích & BI",
+    tabs: {
+      ariaLabel: "Nhóm dự án",
+      personal: "Dự án Cá nhân",
+      enterprise: "Dự án Doanh nghiệp",
+    },
+    links: {
+      github: "Xem mã nguồn {title} trên GitHub",
+      demo: "Mở trang demo {title}",
+      demoAccount: "Xem tài khoản đăng nhập demo {title}",
+    },
+    demoAccess: {
+      title: "Tài khoản Demo",
+      hint: "Nhấn để xem thông tin đăng nhập bản demo",
+      username: "Tài khoản",
+      password: "Mật khẩu",
+      copy: "Sao chép",
+      copied: "Đã chép",
+      showPassword: "Hiện mật khẩu",
+      hidePassword: "Ẩn mật khẩu",
+      openDemo: "Mở demo",
+    },
+    placeholder: {
+      imagePending: "[TODO: Thêm ảnh minh họa dự án]",
     },
     modal: {
       roleHeading: "Vai trò Kiến trúc",
       impactHeading: "Tác động Nghiệp vụ",
       stackHeading: "Công nghệ sử dụng",
+      prevImage: "Ảnh trước",
+      nextImage: "Ảnh tiếp theo",
       close: "Đóng",
     },
     items: {
@@ -146,6 +166,20 @@ export const langVn: TranslationDictionary = {
           "Chuyển đổi hoàn toàn quy trình đào tạo nội bộ sang nền tảng số với lộ trình rõ ràng và kết quả đánh giá năng lực đo lường được.",
         meta: "",
         imageAlt: "Bài học trực tuyến",
+      },
+      legentail: {
+        iconLabel: "POS",
+        categoryLabel: "Retail Management System (POS)",
+        title: "Legentail",
+        summary:
+          "Hệ thống quản lý bán lẻ và máy POS hiện đại, đồng bộ thanh toán tại quầy, tồn kho, đơn hàng và báo cáo doanh thu theo thời gian thực.",
+        description:
+          "Nền tảng Retail Management System toàn diện giúp tối ưu vận hành cửa hàng bán lẻ. Tích hợp giao diện POS bán hàng tốc độ cao cùng quản lý danh mục sản phẩm, đồng bộ tồn kho tức thì, lịch sử đơn hàng và dashboard phân tích doanh thu trên nền tảng PostgreSQL.",
+        role: "Tác giả & Kỹ sư Full-Stack — thiết kế cơ sở dữ liệu PostgreSQL, phát triển ứng dụng web với Next.js & TypeScript và xây dựng giao diện POS/Dashboard bằng Tailwind CSS.",
+        impact:
+          "Tối ưu trọn vẹn quy trình bán lẻ từ thanh toán POS tại quầy đến cập nhật tồn kho và theo dõi doanh thu trực quan trên một nền tảng duy nhất.",
+        meta: "",
+        imageAlt: "Giao diện dashboard và máy POS bán hàng Legentail",
       },
     },
   },

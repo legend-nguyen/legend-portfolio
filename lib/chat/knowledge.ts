@@ -52,7 +52,19 @@ export const knowledge: readonly KnowledgeEntry[] = [
   {
     type: "PROJECT",
     title:
-      "Nền tảng Nhân sự & Tổ chức Cốt lõi — Core HR (Nguồn: trang /projects)",
+      "Legentail — Hệ thống Quản lý Bán lẻ & POS (Dự án Cá nhân, Nguồn: trang /projects)",
+    content:
+      "Dự án cá nhân (Retail Management System / POS). Hệ thống quản lý bán lẻ và máy POS hiện đại, đồng bộ thanh toán tại quầy, danh mục sản phẩm, tồn kho tức thì, lịch sử đơn hàng và dashboard phân tích doanh thu theo thời gian thực. " +
+      "Vai trò: Tác giả & Kỹ sư Full-Stack — thiết kế cơ sở dữ liệu PostgreSQL, phát triển ứng dụng web với Next.js & TypeScript và xây dựng giao diện POS/Dashboard bằng Tailwind CSS. " +
+      "Tác động: Tối ưu trọn vẹn quy trình bán lẻ từ thanh toán POS tại quầy đến cập nhật tồn kho và theo dõi doanh thu trực quan trên một nền tảng duy nhất. " +
+      "Công nghệ: Next.js, TypeScript, Tailwind CSS, PostgreSQL, POS Checkout, Inventory Management, Sales Analytics. " +
+      "Demo trực tuyến: https://legentail.vercel.app/ (có tài khoản demo trong mục Chi tiết dự án trên trang /projects).",
+    url: "/projects",
+  },
+  {
+    type: "PROJECT",
+    title:
+      "Nền tảng Nhân sự & Tổ chức Cốt lõi — Core HR (Dự án Doanh nghiệp, Nguồn: trang /projects)",
     content:
       "Phân hệ HRIS Cốt lõi tại EMSC. Quản lý vòng đời nhân sự (onboarding, biến động, hợp đồng), sơ đồ tổ chức phân cấp đa tầng và phân quyền chi tiết theo phòng ban/chi nhánh. " +
       "Vai trò: Kiến trúc sư phân hệ cốt lõi & Kỹ sư Full-Stack. " +
@@ -96,8 +108,8 @@ export const knowledge: readonly KnowledgeEntry[] = [
     type: "SITE",
     title: "Các trang trên website (Nguồn: components/layout/nav.tsx & app/)",
     content:
-      "/: Trang chủ (giới thiệu tổng quan, điểm nổi bật về kinh nghiệm/AI/stack, các phân hệ HRIS tiêu biểu và thẻ liên hệ). " +
-      "/projects: Danh sách chi tiết các dự án doanh nghiệp & hệ thống HRIS (có bộ lọc theo nhóm và modal xem chi tiết vai trò, tác động, công nghệ). " +
+      "/: Trang chủ (giới thiệu tổng quan, điểm nổi bật về kinh nghiệm/AI/stack, các dự án tiêu biểu và thẻ liên hệ). " +
+      "/projects: Danh sách chi tiết các Dự án Cá nhân (Legentail POS) và Dự án Doanh nghiệp (4 phân hệ HRIS tại EMSC), có tab phân loại và modal xem ảnh, vai trò, tác động, công nghệ và link demo. " +
       "/about: Tổng quan (địa điểm, kinh nghiệm, vị trí, trọng tâm), giới thiệu chi tiết (có nút nghe audio), kinh nghiệm làm việc, chuyên môn và stack công nghệ tương tác.",
   },
   {

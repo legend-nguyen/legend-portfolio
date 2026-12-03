@@ -1,70 +1,27 @@
 "use client";
 
 import { BlurReveal, FadeInText } from "@/components/motion/text-reveal";
+import {
+  ENTERPRISE_PROJECTS,
+  PERSONAL_PROJECTS,
+  type Project,
+} from "@/components/projects/projects-data";
 import { Badge } from "@/components/ui/badge";
 import { FadeIn } from "@/components/ui/motion-primitives";
 import { ProjectMockupFrame } from "@/components/ui/project-mockup-frame";
 import { SpotlightCard } from "@/components/ui/spotlight-card";
 import { useTranslation } from "@/lib/i18n";
-import { TRANSLATION_KEYS, type TranslationKey } from "@/shared/i18n";
-import { ArrowRight, ArrowUpRight } from "lucide-react";
+import { TRANSLATION_KEYS } from "@/shared/i18n";
+import { ArrowRight, ArrowUpRight, ImageIcon } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import type { ReactNode } from "react";
 
-type FeaturedProject = {
-  id: string;
-  categoryLabelKey: TranslationKey;
-  titleKey: TranslationKey;
-  summaryKey: TranslationKey;
-  descriptionKey: TranslationKey;
-  imageAltKey: TranslationKey;
-  image: string;
-  imageRatio: number;
-  mockupUrl: string;
-  stack: readonly string[];
-  flagship?: boolean;
-};
-
-const FEATURED_PROJECTS: readonly FeaturedProject[] = [
-  {
-    id: "hr",
-    categoryLabelKey: TRANSLATION_KEYS.projects.items.hr.categoryLabel,
-    titleKey: TRANSLATION_KEYS.projects.items.hr.title,
-    summaryKey: TRANSLATION_KEYS.projects.items.hr.summary,
-    descriptionKey: TRANSLATION_KEYS.projects.items.hr.description,
-    imageAltKey: TRANSLATION_KEYS.projects.items.hr.imageAlt,
-    image: "/images/projects/hr.png",
-    imageRatio: 2489 / 1271,
-    mockupUrl: "emsc.hris/core-hr",
-    stack: [".NET Core", "SQL Server", "Org Hierarchy", "RBAC"],
-    flagship: true,
-  },
-  {
-    id: "recruitment",
-    categoryLabelKey: TRANSLATION_KEYS.projects.items.recruitment.categoryLabel,
-    titleKey: TRANSLATION_KEYS.projects.items.recruitment.title,
-    summaryKey: TRANSLATION_KEYS.projects.items.recruitment.summary,
-    descriptionKey: TRANSLATION_KEYS.projects.items.recruitment.description,
-    imageAltKey: TRANSLATION_KEYS.projects.items.recruitment.imageAlt,
-    image: "/images/projects/recruitment.png",
-    imageRatio: 16 / 10,
-    mockupUrl: "emsc.hris/recruitment",
-    stack: ["ASP.NET", "Workflow Engine", "Analytics"],
-  },
-  {
-    id: "timekeeping",
-    categoryLabelKey: TRANSLATION_KEYS.projects.items.timekeeping.categoryLabel,
-    titleKey: TRANSLATION_KEYS.projects.items.timekeeping.title,
-    summaryKey: TRANSLATION_KEYS.projects.items.timekeeping.summary,
-    descriptionKey: TRANSLATION_KEYS.projects.items.timekeeping.description,
-    imageAltKey: TRANSLATION_KEYS.projects.items.timekeeping.imageAlt,
-    image: "/images/projects/timekeeping.png",
-    imageRatio: 16 / 10,
-    mockupUrl: "emsc.hris/timekeeping",
-    stack: ["REST APIs", "Payroll Sync", "BI Dashboard"],
-  },
-];
+// Prioritize Personal Projects first, then fill remaining Bento slots with Enterprise Projects
+const FEATURED_PROJECTS: readonly Project[] = [
+  ...PERSONAL_PROJECTS,
+  ...ENTERPRISE_PROJECTS,
+].slice(0, 3);
 
 export function FeaturedWork(): ReactNode {
   const { t } = useTranslation();
@@ -136,12 +93,9 @@ export function FeaturedWork(): ReactNode {
   );
 }
 
-function FlagshipBentoCard({
-  project,
-}: {
-  project: FeaturedProject;
-}): ReactNode {
+function FlagshipBentoCard({ project }: { project: Project }): ReactNode {
   const { t } = useTranslation();
+  const imageSrc = project.image?.trim();
 
   return (
     <FadeIn duration={0.5} className="md:col-span-2">
@@ -184,15 +138,21 @@ function FlagshipBentoCard({
               title={project.mockupUrl}
               aspectRatio={project.imageRatio}
             >
-              <Image
-                src={project.image}
-                alt={t(project.imageAltKey)}
-                fill
-                quality={95}
-                priority
-                sizes="(min-width: 1024px) 620px, 100vw"
-                className="object-cover object-top transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover/card:scale-[1.02]"
-              />
+              {imageSrc ? (
+                <Image
+                  src={imageSrc}
+                  alt={t(project.imageAltKey)}
+                  fill
+                  quality={95}
+                  priority
+                  sizes="(min-width: 1024px) 620px, 100vw"
+                  className="object-cover object-top transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover/card:scale-[1.02]"
+                />
+              ) : (
+                <div className="bg-surface-2 text-text-muted flex h-full w-full items-center justify-center">
+                  <ImageIcon className="h-6 w-6" aria-hidden="true" />
+                </div>
+              )}
             </ProjectMockupFrame>
           </div>
         </SpotlightCard>
@@ -205,10 +165,11 @@ function SecondaryBentoCard({
   project,
   index,
 }: {
-  project: FeaturedProject;
+  project: Project;
   index: number;
 }): ReactNode {
   const { t } = useTranslation();
+  const imageSrc = project.image?.trim();
 
   return (
     <FadeIn delay={0.06 + index * 0.05} duration={0.5} className="h-full">
@@ -232,14 +193,20 @@ function SecondaryBentoCard({
               title={project.mockupUrl}
               aspectRatio={project.imageRatio}
             >
-              <Image
-                src={project.image}
-                alt={t(project.imageAltKey)}
-                fill
-                quality={95}
-                sizes="(min-width: 768px) 48vw, 100vw"
-                className="object-cover object-top transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover/card:scale-[1.02]"
-              />
+              {imageSrc ? (
+                <Image
+                  src={imageSrc}
+                  alt={t(project.imageAltKey)}
+                  fill
+                  quality={95}
+                  sizes="(min-width: 768px) 48vw, 100vw"
+                  className="object-cover object-top transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover/card:scale-[1.02]"
+                />
+              ) : (
+                <div className="bg-surface-2 text-text-muted flex h-full w-full items-center justify-center">
+                  <ImageIcon className="h-5 w-5" aria-hidden="true" />
+                </div>
+              )}
             </ProjectMockupFrame>
 
             <div className="flex flex-1 flex-col justify-between gap-4 pt-1">
