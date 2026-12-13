@@ -158,6 +158,17 @@ export const TRANSLATION_KEYS = {
         meta: "projects.items.legentail.meta",
         imageAlt: "projects.items.legentail.imageAlt",
       },
+      llstudio: {
+        iconLabel: "projects.items.llstudio.iconLabel",
+        categoryLabel: "projects.items.llstudio.categoryLabel",
+        title: "projects.items.llstudio.title",
+        summary: "projects.items.llstudio.summary",
+        description: "projects.items.llstudio.description",
+        role: "projects.items.llstudio.role",
+        impact: "projects.items.llstudio.impact",
+        meta: "projects.items.llstudio.meta",
+        imageAlt: "projects.items.llstudio.imageAlt",
+      },
     },
   },
   contactCard: {

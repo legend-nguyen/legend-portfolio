@@ -117,9 +117,21 @@ function FlagshipBentoCard({ project }: { project: Project }): ReactNode {
                   />
                 </div>
 
-                <h3 className="text-foreground type-subtitle">
-                  {t(project.titleKey)}
-                </h3>
+                <div className="flex items-center gap-2.5">
+                  {project.logo?.trim() ? (
+                    <Image
+                      src={project.logo.trim()}
+                      alt=""
+                      width={26}
+                      height={26}
+                      aria-hidden="true"
+                      className="border-border-hairline h-6.5 w-6.5 shrink-0 rounded-md border object-cover"
+                    />
+                  ) : null}
+                  <h3 className="text-foreground type-subtitle">
+                    {t(project.titleKey)}
+                  </h3>
+                </div>
                 <p className="text-text-secondary type-body">
                   {t(project.descriptionKey)}
                 </p>
@@ -211,9 +223,21 @@ function SecondaryBentoCard({
 
             <div className="flex flex-1 flex-col justify-between gap-4 pt-1">
               <div className="flex flex-col gap-1.5">
-                <h3 className="text-foreground type-heading">
-                  {t(project.titleKey)}
-                </h3>
+                <div className="flex items-center gap-2">
+                  {project.logo?.trim() ? (
+                    <Image
+                      src={project.logo.trim()}
+                      alt=""
+                      width={22}
+                      height={22}
+                      aria-hidden="true"
+                      className="border-border-hairline h-5.5 w-5.5 shrink-0 rounded-md border object-cover"
+                    />
+                  ) : null}
+                  <h3 className="text-foreground type-heading">
+                    {t(project.titleKey)}
+                  </h3>
+                </div>
                 <p className="text-text-secondary type-body line-clamp-3">
                   {t(project.summaryKey)}
                 </p>

@@ -312,6 +312,16 @@ function ProjectExplorerCard({
         <div className="flex flex-1 flex-col justify-between gap-4 pt-1">
           <div className="flex flex-col gap-1.5">
             <div className="flex flex-wrap items-center gap-2">
+              {project.logo?.trim() ? (
+                <Image
+                  src={project.logo.trim()}
+                  alt=""
+                  width={22}
+                  height={22}
+                  aria-hidden="true"
+                  className="border-border-hairline h-5.5 w-5.5 shrink-0 rounded-md border object-cover"
+                />
+              ) : null}
               <h3 className="text-foreground type-heading">{title}</h3>
               <ProjectExternalLinks
                 title={title}
@@ -366,6 +376,16 @@ function ProjectDetailModalBody({
           ) : null}
         </div>
         <div className="flex flex-wrap items-center gap-2">
+          {project.logo?.trim() ? (
+            <Image
+              src={project.logo.trim()}
+              alt=""
+              width={24}
+              height={24}
+              aria-hidden="true"
+              className="border-border-hairline h-6 w-6 shrink-0 rounded-md border object-cover"
+            />
+          ) : null}
           <DialogTitle>{title}</DialogTitle>
           <ProjectExternalLinks
             title={title}

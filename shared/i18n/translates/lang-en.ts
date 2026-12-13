@@ -180,6 +180,20 @@ export const langEn: TranslationDictionary = {
         meta: "",
         imageAlt: "Legentail retail management dashboard and POS interface",
       },
+      llstudio: {
+        iconLabel: "3D Book",
+        categoryLabel: "Interactive 3D Book Studio",
+        title: "LLStudio",
+        summary:
+          "Web-based 3D picture-book studio with tactile page-flipping, 5 customizable 3D diorama rooms, drag-and-drop page editor, procedural audio, and online sharing.",
+        description:
+          "An interactive 3D hardcover book studio built with React, Three.js, and Canvas for creating, customizing, and sharing digital scrapbooks, memory albums, and visual portfolios. Features a 4-tab studio editor (drag-and-drop page canvas with 14 templates, animated illustrations, stickers & layer manager; interactive 3D props & real-time sunlight controls across 5 themed rooms; hardcover & guestbook customization; procedural ambient music & realistic page-flip sound effects) with IndexedDB auto-save, JSON import/export, and Google-authenticated online sharing.",
+        role: "Creator & Full-Stack Creative Engineer — built the Three.js 3D diorama scenes with real-time sunlight and draggable props, Canvas page renderer with tactile flip physics, 4-tab visual book editor with IndexedDB persistence, and procedural Web Audio soundscapes.",
+        impact:
+          "Transformed static photo albums and personal stories into immersive, editable 3D books that anyone can customize and share directly in the browser with zero installs.",
+        meta: "",
+        imageAlt: "LLStudio interactive 3D themed picture-book studio",
+      },
     },
   },
   contactCard: {

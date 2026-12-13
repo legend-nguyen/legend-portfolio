@@ -64,6 +64,17 @@ export const knowledge: readonly KnowledgeEntry[] = [
   {
     type: "PROJECT",
     title:
+      "LLStudio — Studio Sách Tranh 3D Tương tác (Dự án Cá nhân, Nguồn: trang /projects)",
+    content:
+      "Dự án cá nhân (Book Studio) cho phép tạo, chỉnh sửa và chia sẻ sách bìa cứng 3D tương tác ngay trên trình duyệt (lật trang bằng click, kéo mép trang, phím mũi tên). " +
+      "Gồm Xưởng sách 4 tab: biên tập trang kéo-thả (14 mẫu trang, tranh động khi di chuột, sticker, quản lý layer), cảnh 3D tương tác (5 chủ đề: Tình yêu, Du lịch biển, Phòng chơi, Lễ cưới, Thiên nhiên; 13 đồ vật 3D kéo-thả/xoay và chỉnh hướng nắng thời gian thực), tùy biến bìa sách & sổ lưu bút, cùng hệ thống nhạc nền tạo tự động theo chủ đề và tiếng lật giấy (giấy mỏng/bìa dày). Hỗ trợ tự động lưu IndexedDB, xuất/nhập JSON và đăng nhập Google để xuất bản chia sẻ trực tuyến. " +
+      "Công nghệ: React, Vite, TypeScript, Three.js, HTML5 Canvas, Web Audio API, IndexedDB. " +
+      "Demo trực tuyến: https://www.llstudio.cv | Mã nguồn: https://github.com/legend-nguyen/llstudio.",
+    url: "/projects",
+  },
+  {
+    type: "PROJECT",
+    title:
       "Nền tảng Nhân sự & Tổ chức Cốt lõi — Core HR (Dự án Doanh nghiệp, Nguồn: trang /projects)",
     content:
       "Phân hệ HRIS Cốt lõi tại EMSC. Quản lý vòng đời nhân sự (onboarding, biến động, hợp đồng), sơ đồ tổ chức phân cấp đa tầng và phân quyền chi tiết theo phòng ban/chi nhánh. " +
@@ -85,7 +96,8 @@ export const knowledge: readonly KnowledgeEntry[] = [
   },
   {
     type: "PROJECT",
-    title: "Chấm công, Tính lương & BI — Timekeeping, Payroll & BI (Nguồn: trang /projects)",
+    title:
+      "Chấm công, Tính lương & BI — Timekeeping, Payroll & BI (Nguồn: trang /projects)",
     content:
       "Phân hệ Phân tích & BI tại EMSC. Xây dựng API đồng bộ hiệu suất cao kết nối chấm công, tính lương, đánh giá KPIs và hệ thống báo cáo quản trị Dashboard/BI. " +
       "Vai trò: Kỹ sư Backend & Tích hợp. " +
@@ -114,7 +126,8 @@ export const knowledge: readonly KnowledgeEntry[] = [
   },
   {
     type: "FAQ",
-    title: "Cách liên hệ & Mạng xã hội (Nguồn: components/contact/contact-card.tsx)",
+    title:
+      "Cách liên hệ & Mạng xã hội (Nguồn: components/contact/contact-card.tsx)",
     content:
       "Email: thoainguyen.240899@gmail.com (có nút sao chép nhanh trên trang chủ và thẻ liên hệ).\n" +
       "LinkedIn: https://www.linkedin.com/in/nguyen-thoai-745390442/\n" +

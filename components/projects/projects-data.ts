@@ -1,5 +1,12 @@
 import { TRANSLATION_KEYS, type TranslationKey } from "@/shared/i18n";
-import { Clock, GraduationCap, Store, UserSearch, Users } from "lucide-react";
+import {
+  BookOpen,
+  Clock,
+  GraduationCap,
+  Store,
+  UserSearch,
+  Users,
+} from "lucide-react";
 import type { ComponentType } from "react";
 
 export type ProjectTab = "personal" | "enterprise";
@@ -7,6 +14,8 @@ export type ProjectTab = "personal" | "enterprise";
 export type Project = {
   id: string;
   icon: ComponentType<{ className?: string }>;
+  /** Đường dẫn logo tùy chọn (hiển thị nhỏ cạnh tiêu đề khi có). */
+  logo?: string;
   iconLabelKey: TranslationKey;
   categoryLabelKey: TranslationKey;
   titleKey: TranslationKey;
@@ -69,6 +78,42 @@ export const PERSONAL_PROJECTS: readonly Project[] = [
       username: "test",
       password: "123!@#",
     },
+  },
+  {
+    id: "llstudio",
+    icon: BookOpen,
+    logo: "/images/projects/llstudio-symbol-app-icon.png",
+    iconLabelKey: TRANSLATION_KEYS.projects.items.llstudio.iconLabel,
+    categoryLabelKey: TRANSLATION_KEYS.projects.items.llstudio.categoryLabel,
+    titleKey: TRANSLATION_KEYS.projects.items.llstudio.title,
+    summaryKey: TRANSLATION_KEYS.projects.items.llstudio.summary,
+    descriptionKey: TRANSLATION_KEYS.projects.items.llstudio.description,
+    roleKey: TRANSLATION_KEYS.projects.items.llstudio.role,
+    impactKey: TRANSLATION_KEYS.projects.items.llstudio.impact,
+    metaKey: TRANSLATION_KEYS.projects.items.llstudio.meta,
+    imageRatio: 16 / 10,
+    image: "/images/projects/theme_sea.png",
+    detailImages: [
+      "/images/projects/theme_sea.png",
+      "/images/projects/theme_playroom.png",
+      "/images/projects/theme_love.png",
+      "/images/projects/theme_wedding.png",
+      "/images/projects/theme_nature.png",
+    ],
+    imageAltKey: TRANSLATION_KEYS.projects.items.llstudio.imageAlt,
+    mockupUrl: "llstudio.cv",
+    stack: ["React", "TypeScript", "Three.js", "Canvas"],
+    fullStack: [
+      "React",
+      "Vite",
+      "TypeScript",
+      "Three.js",
+      "HTML5 Canvas",
+      "Web Audio API",
+      "IndexedDB",
+    ],
+    githubUrl: "https://github.com/legend-nguyen/llstudio",
+    demoUrl: "https://www.llstudio.cv",
   },
 ];
 

@@ -196,7 +196,10 @@ export function DialogContent({
   return createPortal(
     <AnimatePresence>
       {open ? (
-        <div className="fixed inset-0 z-[100] flex items-center justify-center p-4 sm:p-6">
+        <div
+          data-lenis-prevent
+          className="fixed inset-0 z-[100] flex items-center justify-center p-4 sm:p-6"
+        >
           <motion.div
             aria-hidden="true"
             initial={{ opacity: 0 }}
@@ -320,7 +323,11 @@ export function DialogBody({
 }: ComponentPropsWithoutRef<"div">): ReactNode {
   return (
     <div
-      className={cn("flex-1 overflow-y-auto px-6 py-5", className)}
+      data-lenis-prevent
+      className={cn(
+        "min-h-0 flex-1 overflow-y-auto overscroll-contain px-6 py-5",
+        className
+      )}
       {...rest}
     >
       {children}
