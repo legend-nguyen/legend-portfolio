@@ -102,7 +102,7 @@ export const PERSONAL_PROJECTS: readonly Project[] = [
     ],
     imageAltKey: TRANSLATION_KEYS.projects.items.llstudio.imageAlt,
     mockupUrl: "llstudio.cv",
-    stack: ["React", "TypeScript", "Three.js", "Canvas"],
+    stack: ["React", "TypeScript", "Three.js", "Canvas", "PostgreSQL"],
     fullStack: [
       "React",
       "Vite",
@@ -111,6 +111,7 @@ export const PERSONAL_PROJECTS: readonly Project[] = [
       "HTML5 Canvas",
       "Web Audio API",
       "IndexedDB",
+      "PostgreSQL",
     ],
     githubUrl: "https://github.com/legend-nguyen/llstudio",
     demoUrl: "https://www.llstudio.cv",
